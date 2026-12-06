@@ -1,0 +1,23 @@
+{
+  "markers":["review-a","review-b"],
+  "rounds":["baseline","followup","next"],
+  "criteria":{"evidence":{"max":5,"threshold":2},"clarity":{"max":5,"threshold":2}},
+  "work":[{"id":"sample-01","round":"baseline"},{"id":"sample-02","round":"baseline"},{"id":"sample-03","round":"followup"},{"id":"sample-04","round":"followup"}],
+  "scores":[
+    {"work":"sample-01","criterion":"evidence","marker":"review-a","score":2},
+    {"work":"sample-01","criterion":"evidence","marker":"review-b","score":4},
+    {"work":"sample-02","criterion":"evidence","marker":"review-a","score":4},
+    {"work":"sample-02","criterion":"evidence","marker":"review-b","score":2},
+    {"work":"sample-03","criterion":"evidence","marker":"review-a","score":2},
+    {"work":"sample-03","criterion":"evidence","marker":"review-b","score":4},
+    {"work":"sample-04","criterion":"evidence","marker":"review-a","score":3},
+    {"work":"sample-04","criterion":"evidence","marker":"review-b","score":5},
+    {"work":"sample-01","criterion":"clarity","marker":"review-a","score":3},
+    {"work":"sample-01","criterion":"clarity","marker":"review-b","score":3},
+    {"work":"sample-02","criterion":"clarity","marker":"review-a","score":4},
+    {"work":"sample-02","criterion":"clarity","marker":"review-b","score":4},
+    {"work":"sample-03","criterion":"clarity","marker":"review-a","score":1},
+    {"work":"sample-03","criterion":"clarity","marker":"review-b","score":2},
+    {"work":"sample-04","criterion":"clarity","marker":"review-a","score":4}
+  ]
+}
